@@ -2,13 +2,13 @@
 <img width="1535" height="1024" alt="WhatsApp Image 2026-06-09 at 21 08 26" src="https://github.com/user-attachments/assets/a4490545-103a-480f-beea-40f43072170c" />
 
 
-# 🛒 Sistema de Mini Mercado — Projeto A3
+# Sistema de Mini Mercado — Projeto A3
 
 Sistema de gerenciamento de mini mercado desenvolvido em **Java**, executado inteiramente via terminal (console). Permite o gerenciamento de produtos, clientes e realização de compras com controle de estoque e persistência de dados em arquivos CSV.
 
 ---
 
-## 📋 Funcionalidades
+## Funcionalidades
 
 - **CRUD de Produtos** — cadastrar, listar, buscar, alterar e remover produtos
 - **CRUD de Clientes** — cadastrar, listar, buscar, alterar e remover clientes
@@ -18,7 +18,7 @@ Sistema de gerenciamento de mini mercado desenvolvido em **Java**, executado int
 
 ---
 
-## 🗂️ Estrutura de Menus
+## Estrutura de Menus
 
 ```
 Menu Principal
@@ -43,7 +43,7 @@ Menu Principal
 
 ---
 
-## 🏗️ Arquitetura do Projeto
+## Arquitetura do Projeto
 
 O projeto segue uma arquitetura em camadas, separando responsabilidades por pacotes:
 
@@ -58,7 +58,7 @@ O projeto segue uma arquitetura em camadas, separando responsabilidades por paco
 
 ---
 
-## 🧱 Classes de Modelo
+## Classes de Modelo
 
 ### `Produto`
 | Atributo | Tipo | Descrição |
@@ -81,7 +81,7 @@ Representa um item adicionado durante uma compra, associando produto e quantidad
 
 ---
 
-## 💾 Persistência de Dados
+## Persistência de Dados
 
 Os dados são armazenados na pasta `data/` em formato `.csv`:
 
@@ -102,7 +102,7 @@ Os arquivos são carregados automaticamente ao iniciar o sistema e atualizados a
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 mini-mercado/
@@ -130,7 +130,7 @@ mini-mercado/
 
 ---
 
-## ▶️ Como Executar
+## Como Executar
 
 ### Pré-requisitos
 
@@ -163,7 +163,7 @@ java -cp bin Main
 
 ---
 
-## 👥 Integrantes do Grupo
+## Integrantes do Grupo
 | Nome                       |    RA     |
 |---|---|
 | Amanda Araujo de Almeida  |82614684|
